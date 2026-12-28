@@ -4,8 +4,8 @@ Personal and academic website: https://sohamdas-stat.github.io/
 
 ## Contents
 
-- `index.html`: About, Research, CV, Teaching, Projects & Apps, Industry, and Contact sections.
-- `industry.html`: industry-facing page.
+- `index.html`: About, Research, CV, Teaching, Projects & Apps, and Contact sections.
+- `industry.html`: industry-facing page, linked from Contact as “My other webpage”.
 - `My_CV.pdf`: downloadable curriculum vitae.
 - `styles.css`: responsive styling and locally embedded icon styling.
 - `tabs.js`: keyboard-accessible tab navigation with direct section links.
